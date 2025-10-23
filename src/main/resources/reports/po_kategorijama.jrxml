@@ -1,0 +1,84 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="po_kategorijama" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="91b5c784-5770-4009-8123-f073c98d1f2f">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="nazivKategorije" class="java.lang.String"/>
+	<field name="brojSalona" class="java.lang.Long"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="79" splitType="Stretch">
+			<staticText>
+				<reportElement x="112" y="24" width="330" height="30" uuid="8cdee287-f738-4447-bc31-8fda2eb6c7d9"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Broj salona po kategorijama]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="70" splitType="Stretch">
+			<staticText>
+				<reportElement x="430" y="17" width="100" height="30" uuid="3973d8e3-7e14-4003-8616-60b7bc6f121e"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="14" isBold="true" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Broj Salona]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="10" y="17" width="141" height="30" uuid="d0e3004e-52a1-4e12-a228-67d97aff139b"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="14" isBold="true" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Naziv Kategorije]]></text>
+			</staticText>
+			<line>
+				<reportElement x="-20" y="50" width="595" height="2" uuid="e62b12a8-c9c5-4397-bc65-31a422ead8c8"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="64" splitType="Stretch">
+			<textField>
+				<reportElement x="400" y="20" width="161" height="30" uuid="5c029c6b-f6ae-4b5d-827b-a469a7279844"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{brojSalona}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="0" y="20" width="200" height="30" uuid="b7eb3414-7851-431c-8b38-a2a3123771e4"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{nazivKategorije}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="-30" y="50" width="595" height="1" uuid="57b727f9-30f9-4bd6-b388-f51d1911400d"/>
+			</line>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="60" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="555" height="60" uuid="be3843eb-12ce-4101-9bbb-c24d71110663"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

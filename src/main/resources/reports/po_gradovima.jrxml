@@ -1,0 +1,98 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="po_gradovima" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="f40104b6-f2aa-41bf-8295-9c6b837d6b3f">
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="grad" class="java.lang.String"/>
+	<field name="brojSalona" class="java.lang.Long"/>
+	<field name="brojRecenzija" class="java.lang.Long"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="82" splitType="Stretch">
+			<staticText>
+				<reportElement x="66" y="26" width="422" height="30" uuid="e7f501e3-1d62-421d-b8bd-eb2d5c1f660c"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Izveštaj o aktivnosti po gradovima]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="19" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="59" splitType="Stretch">
+			<staticText>
+				<reportElement x="0" y="15" width="100" height="30" uuid="d05d9d31-9e47-4472-948a-74d0914e9835"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="14" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Grad]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="220" y="15" width="100" height="30" uuid="f51d3bd5-9758-4a7f-af91-6ea8f274e9bb"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="14" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Broj Salona]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="450" y="15" width="100" height="30" uuid="7d0d298f-2093-475f-93e4-6abbf5b4d32a"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="14" isItalic="true"/>
+				</textElement>
+				<text><![CDATA[Broj Recenzija]]></text>
+			</staticText>
+			<line>
+				<reportElement x="-27" y="50" width="595" height="1" uuid="93a66437-7409-469d-b606-e3721fd1d1c2"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="55" splitType="Stretch">
+			<textField>
+				<reportElement x="450" y="10" width="100" height="30" uuid="9deb3c79-1f0c-4feb-955b-acb83087eeda"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{brojRecenzija}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="227" y="10" width="100" height="30" uuid="80e9f2ad-4fcc-429c-b9b0-178462d8ffd5"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{brojSalona}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="-10" y="10" width="100" height="30" uuid="68153a8a-f572-4640-9f46-775de0b3e3b1"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{grad}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="-27" y="50" width="595" height="1" uuid="e0f4c703-adb6-4124-a3a5-4b994d2eca38"/>
+			</line>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="58" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="555" height="58" uuid="5e2c39d3-a9f2-46fa-a074-bdee450a04c1"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>

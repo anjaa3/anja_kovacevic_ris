@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!-- Created with Jaspersoft Studio version 6.21.5.final using JasperReports Library version 6.21.5-74d586df47b25dbd05bd0957999819196e59934a  -->
+<jasperReport xmlns="http://jasperreports.sourceforge.net/jasperreports" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xsi:schemaLocation="http://jasperreports.sourceforge.net/jasperreports http://jasperreports.sourceforge.net/xsd/jasperreport.xsd" name="prosecne_ocene" pageWidth="595" pageHeight="842" columnWidth="555" leftMargin="20" rightMargin="20" topMargin="20" bottomMargin="20" uuid="a5ee182b-6d55-4964-ac44-d6453e0766a3">
+	<property name="com.jaspersoft.studio.data.defaultdataadapter" value="One Empty Record"/>
+	<queryString>
+		<![CDATA[]]>
+	</queryString>
+	<field name="prosecnaOcena" class="java.lang.Double"/>
+	<field name="brojRecenzija" class="java.lang.Long"/>
+	<field name="naziv" class="java.lang.String"/>
+	<background>
+		<band splitType="Stretch"/>
+	</background>
+	<title>
+		<band height="60" splitType="Stretch">
+			<staticText>
+				<reportElement x="81" y="15" width="392" height="30" uuid="a2ccb0c2-7b7c-4543-8ea7-a3242ab6634b"/>
+				<textElement>
+					<font fontName="DejaVu Sans" size="20" isBold="true"/>
+				</textElement>
+				<text><![CDATA[Izveštaj o prosečnim ocenama salona]]></text>
+			</staticText>
+		</band>
+	</title>
+	<pageHeader>
+		<band height="35" splitType="Stretch"/>
+	</pageHeader>
+	<columnHeader>
+		<band height="65" splitType="Stretch">
+			<staticText>
+				<reportElement x="212" y="20" width="130" height="30" uuid="0609ec83-9f70-41dd-883f-8d8b66c43c24"/>
+				<textElement textAlignment="Center">
+					<font fontName="DejaVu Sans" size="16"/>
+				</textElement>
+				<text><![CDATA[Prosečna ocena]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="430" y="20" width="120" height="30" uuid="e68f05fc-7151-4bce-abea-46d88f1910e8"/>
+				<textElement textAlignment="Center">
+					<font fontName="DejaVu Sans" size="16"/>
+				</textElement>
+				<text><![CDATA[Broj recenzija]]></text>
+			</staticText>
+			<staticText>
+				<reportElement x="0" y="20" width="110" height="30" uuid="6f02ba4a-c10c-4319-a14f-b638262dcf4a"/>
+				<textElement textAlignment="Center">
+					<font fontName="DejaVu Sans" size="16"/>
+				</textElement>
+				<text><![CDATA[Naziv Salona]]></text>
+			</staticText>
+			<line>
+				<reportElement x="-20" y="53" width="590" height="1" uuid="00b1ce46-2a64-46fc-89a1-8107ccd90a1a"/>
+			</line>
+		</band>
+	</columnHeader>
+	<detail>
+		<band height="58" splitType="Stretch">
+			<textField>
+				<reportElement x="209" y="20" width="137" height="30" uuid="26572143-139a-41ca-b363-00ca80534072"/>
+				<textElement textAlignment="Center">
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{prosecnaOcena}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="422" y="20" width="122" height="30" uuid="69af536c-f39d-4494-87c4-10f4f7c431d9"/>
+				<textElement textAlignment="Right">
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{brojRecenzija}]]></textFieldExpression>
+			</textField>
+			<textField>
+				<reportElement x="5" y="20" width="135" height="30" uuid="5d49fdef-4957-416b-b429-057cc0b69d72"/>
+				<textElement textAlignment="Left">
+					<font fontName="DejaVu Sans" size="12"/>
+				</textElement>
+				<textFieldExpression><![CDATA[$F{naziv}]]></textFieldExpression>
+			</textField>
+			<line>
+				<reportElement x="-20" y="53" width="590" height="1" uuid="00059fd1-7f96-4cba-9e04-b87de4d7e573"/>
+			</line>
+		</band>
+	</detail>
+	<columnFooter>
+		<band height="45" splitType="Stretch"/>
+	</columnFooter>
+	<pageFooter>
+		<band height="60" splitType="Stretch">
+			<textField>
+				<reportElement x="0" y="0" width="555" height="60" uuid="9415de1c-8b28-4bbc-87a8-407628ecac8f"/>
+				<textElement textAlignment="Center"/>
+				<textFieldExpression><![CDATA[$V{PAGE_NUMBER}]]></textFieldExpression>
+			</textField>
+		</band>
+	</pageFooter>
+	<summary>
+		<band height="42" splitType="Stretch"/>
+	</summary>
+</jasperReport>
